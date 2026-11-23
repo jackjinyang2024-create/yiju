@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "译句 · 你的英语学习空间",
+  "short_name": "译句",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#f5f7fa",
+  "description": "离线查词、个人句库与每日学习。学习记录保存在本机，可导出完整备份。",
+  "icons": [
+    {
+      "src": "./icons/icon-192-v4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
