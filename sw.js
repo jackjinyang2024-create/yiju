@@ -1,4 +1,4 @@
-const VERSION = 'yiju-pages-shell-v1-57e3b6f926a224';
+const VERSION = 'yiju-pages-shell-v1-3bcc1594703ac3';
 const CORE = ['./', './styles.css', './app.bundle.js', './dictionary-worker.js', './dictionary-cache.js', './dictionary-search.js', './dictionary/manifest.json'];
 const OPTIONAL = ["./index.html","./manifest.webmanifest","./install.webmanifest","./icons/app-icon-v4.svg","./icons/icon-192-v4.png","./icons/icon-512-v4.png","./icons/apple-touch-icon-v4.png","./icons/favicon-32-v4.png","./icons/brand-symbol-v2.svg","./icons/brand-symbol-dark-v2.svg","./dictionary/common.json","./ECDICT-LICENSE.txt"];
 // startup-assets:start

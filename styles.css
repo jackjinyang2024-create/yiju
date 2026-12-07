@@ -242,7 +242,12 @@
   .rating-button svg{width:13px;height:13px}
   .rating-button.forgot{background:var(--red)}
   .rating-button.vague{background:var(--orange)}
-  .rating-button.mastered{background:var(--green)}
+  .remember-rating{position:relative;-webkit-touch-callout:none}
+  .rating-button.remembered{width:100%;background:var(--green);-webkit-touch-callout:none}
+  .mastery-hint{position:absolute;z-index:1;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--surface);color:var(--green);font-size:12px;font-weight:600;white-space:nowrap;pointer-events:none;box-shadow:0 2px 8px var(--shadow-color)}
+  .mastery-hint svg{position:absolute;inset:0;width:100%;height:100%;stroke-width:2.5}
+  .mastery-ring-track{stroke:var(--line)}
+  .mastery-ring-progress{stroke:currentColor;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
   .wordbook-search{margin-bottom:20px}
   .wordbook-list{overflow:hidden;border-radius:12px;background:var(--surface)}
   .wordbook-entry+.wordbook-entry{border-top:var(--hairline) solid var(--line)}
