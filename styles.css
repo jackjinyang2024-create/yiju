@@ -205,8 +205,7 @@
   .practice-frame.swipe-row{border-radius:28px;box-shadow:0 5px 12px var(--shadow-color)}
   .practice-frame>.swipe-track{height:100%;border-radius:28px;background:var(--surface)}
   .practice-stack{touch-action:pan-y;user-select:none}
-  .practice-card{position:absolute;inset:0;display:flex;flex-direction:column;border:var(--hairline) solid var(--line);border-radius:28px;background:var(--surface);overflow:hidden;box-shadow:0 5px 12px var(--shadow-color);will-change:transform;transform:translateX(var(--card-x,0px));backface-visibility:hidden}
-  .practice-card.ghost{pointer-events:none}
+  .practice-card{position:absolute;inset:0;display:flex;flex-direction:column;border:var(--hairline) solid var(--line);border-radius:28px;background:var(--surface);overflow:hidden;box-shadow:0 5px 12px var(--shadow-color)}
   .practice-card .half{flex:1;min-height:0;position:relative;display:flex;flex-direction:column;background:var(--surface)}
   .practice-card .half+.half{border-top:1px solid var(--line)}
   .half-label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0;height:52px;padding:0 20px;color:var(--secondary);font-size:12px;font-weight:500}
@@ -217,9 +216,7 @@
   .study-completion{flex:1;min-height:0;display:flex;flex-direction:column}
   .study-completion-label{border-bottom:var(--hairline) solid var(--line)}
   .study-completion-label.is-idle{visibility:hidden}
-  .study-bottom{display:flex;align-items:center;gap:12px}
-  .study-bottom .muted{font-size:12px;font-weight:400;font-variant-numeric:tabular-nums;border-radius:999px;background:var(--canvas);padding:5px 10px}
-  .study-bottom .icon-button svg{width:15px;height:15px}
+  .study-seen-count{font-weight:400;font-variant-numeric:tabular-nums;border-radius:999px;background:var(--canvas);padding:5px 10px;white-space:nowrap}
   .half-label .icon-button{width:36px;height:36px}
   .half-label .icon-button svg{width:17px;height:17px}
   .english-half .half-label .icon-button{color:var(--accent);opacity:0;pointer-events:none}
